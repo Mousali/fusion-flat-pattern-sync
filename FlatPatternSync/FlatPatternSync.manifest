@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "addin",
+  "id": "b311134a-457c-4f26-bd8c-6a197f6c6e63",
+  "author": "Ammar Mousali",
+  "description": {
+    "": "Show the active sheet metal flat pattern in Manufacture and smoothly align the view to the milling setup's Z axis."
+  },
+  "version": "1.0.0",
+  "runOnStartup": true,
+  "supportedOS": "windows",
+  "editEnabled": true
+}
